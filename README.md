@@ -39,22 +39,28 @@ Context menu customization is useful when an application needs file-management a
 6. Run the application using `Ctrl+F5`.
  
 **Visual Studio Code**
- 
+
 1. Open the repository folder in Visual Studio Code.
-2. Navigate to the repository root that contains `AddCustomItemToContextMenu.sln`.
-3. Restore packages:
- 
+2. Open the integrated terminal.
+3. Navigate to the `Server` project directory:
+
+```bash
+cd Server 
+```
+
+4. Restore project dependencies:
+
 ```bash
 dotnet restore
 ```
- 
-4. Run the hosted application:
- 
+
+5. Run the application:
+
 ```bash
-dotnet run --project Server/AddCustomItemToContextMenu.Server.csproj
+dotnet run
 ```
- 
-5. Open the URL displayed in the console output.
+
+6. Open the local URL displayed in the terminal after the application starts.
 
 ## Project Structure
 
